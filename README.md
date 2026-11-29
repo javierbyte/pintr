@@ -6,6 +6,9 @@ illustrations from your pictures.
 All the processing is made locally, your images never leave your computer and
 you are free to use them as you please.
 
+Also available for iPhone and iPad on the
+[App Store](https://apps.apple.com/app/id6832342454).
+
 The platform-neutral, incremental generator is documented in
 [PINTR core](lib/pintr-core/README.md). It is currently a local module, not a
 published package.

@@ -299,6 +299,10 @@ input[type='range'].toggle::-moz-range-thumb {
   margin-bottom: 4px;
 }
 
+.instructions p + p {
+  margin-top: 16px;
+}
+
 .instructions strong {
   color: #34495e;
 }

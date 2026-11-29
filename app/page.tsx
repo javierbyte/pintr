@@ -218,6 +218,13 @@ export default function Page() {
             <li>Download. Your pictures never leave your computer.</li>
           </ol>
           <p>
+            {'New: PINTR is now on iPhone and iPad. '}
+            <a href="https://apps.apple.com/app/id6832342454">
+              Get it on the App Store
+            </a>
+            .
+          </p>
+          <p>
             {'More information and source available on '}
             <a href="https://github.com/javierbyte/pintr">Github</a>.
           </p>
